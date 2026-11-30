@@ -33,6 +33,19 @@ VaultGuard is a modern, user-friendly password strength tester and secure passwo
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/vaultguard.git
-   cd vaultguard
+   git clone https://github.com/Solimansorks/Smart-Password-Strength-Security-Analyzer.git
+   cd Smart-Password-Strength-Security-Analyzer
+   ```
+2. Open `index.html` in your browser. There is no build step and no dependencies to install.
+
+## 📁 Project Structure
+
 ```
+├── index.html   # Page markup
+├── style.css    # Styling
+└── script.js    # Strength analysis, generator and clipboard logic
+```
+
+## 📄 License
+
+See the [LICENSE](LICENSE) file.
